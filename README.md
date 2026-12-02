@@ -1,4 +1,6 @@
-![Adapt](Adapt.jpeg)
+<p align="center">
+  <img src="Adapt.jpeg" alt="Adapt" width="350" />
+</p>
 
 # Adapt
 
