@@ -95,3 +95,16 @@ To adapt this library for real quantum hardware and circuit simulators, developm
 ## License
 
 See [`LICENSE`](LICENSE) for details.
+
+
+## Step-by-Step
+
+step by step for adapt: 
+
+1. uniform grid line generator 
+2. control algorithm 
+3. code review (both) 
+4. make uneven or non uniform gridline 
+5. script to compare adapt and control algorithm to  both gridlines put the results on spreadsheet and gather information 
+6. Fix adapt bugs 
+7. Re run adapt with new bug fixes and compare it to the rest of the results
